@@ -1,0 +1,233 @@
+:root {
+    --text-color: #a67c7c; /* Warna Rose Gold sesuai desain */
+    --pink-elegant: #f14e95;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.font-sacramento {
+    font-family: "Sacramento", cursive;
+}
+
+/* HEADLINE TEKS DI BAWAH JUDUL INFORMASI ACARA */
+.headline-text {
+    font-family: "Work Sans", sans-serif;
+    font-size: 1rem;
+    color: #8a6d6d; /* lembut & elegan */
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    line-height: 1.7;
+}
+
+/* JUDUL ACARA PERNIKAHAN */
+.judul-acara {
+    color: var(--pink-elegant);
+}
+
+
+/* FOTO MEMPELAI */
+.foto-mempelai {
+    max-width: 320px;
+    margin: auto;
+}
+
+.foto-mempelai img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* NAMA MEMPELAI */
+.nama-mempelai {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: #f14e95;
+}
+
+/* ORANG TUA */
+.ortu-mempelai {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* SOSIAL MEDIA */
+.sosial-media a {
+    text-decoration: none;
+    color: #f14e95;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.sosial-media i {
+    margin-right: 6px;
+}
+
+/* Update pada style.css */
+
+.section-acara {
+    background-image: url('img/begrund.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; /* Diubah dari contain ke cover agar panjangnya pas */
+    background-position: center;
+    background-attachment: fixed; /* Membuat efek paralaks yang cantik */
+    padding-top: 100px;
+    padding-bottom: 100px;
+    min-height: 100vh;
+}
+
+/* Responsif untuk Nama Mobile */
+.nama-mempelai-mobile {
+    font-size: 1.4rem;
+    color: #f14e95;
+    margin-bottom: 5px;
+}
+
+.ortu-mempelai-mobile {
+    font-size: 0.7rem;
+    color: #666;
+}
+
+.foto-mempelai-mobile img {
+    border: 3px solid #f14e95;
+}
+
+.info-box {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #f14e95;
+}
+
+html {
+    scroll-behavior: smooth; /* Membuat transisi klik tombol jadi halus */
+}
+
+
+
+
+
+    
+
+    .mempelai-kiri,
+    .mempelai-kanan {
+        width: 50%;
+        text-align: center;
+    }
+
+    /* FOTO DI BAWAH NAMA */
+    .foto-mempelai {
+        order: 2;
+    }
+
+    .nama-mempelai {
+        font-size: 2.2rem;
+    }
+
+
+
+
+/* HERO SECTION - Pengaturan Center Presisi */
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    /* Menggunakan URL gambar dekorasi yang elegan */
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+                url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=2000') no-repeat center center;
+    background-size: cover;
+    /* Membuat konten di tengah secara vertikal & horizontal */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+}
+
+/* KOTAK PUTIH TRANSPARAN (Sesuai Referensi Gambar) */
+.hero-box {
+    background: rgba(255, 255, 255, 0.85); 
+    padding: 25px 50px;
+    margin-bottom: 15px;
+    width: fit-content;
+    min-width: 60%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    border-radius: 4px;
+}
+
+.hero-box h1 {
+    font-family: "Sacramento", cursive;
+    font-size: 5.5rem;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* KOTAK SUB-TEXT */
+.hero-sub-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 10px 30px;
+    margin-bottom: 35px;
+    border-radius: 4px;
+}
+
+.hero-sub-box p {
+    color: var(--text-color);
+    font-size: 1.3rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* TOMBOL GRADIENT ELEGAN */
+.btn-buka {
+    background: linear-gradient(to right, #e29587, #b07d6a);
+    color: white !important;
+    font-size: 1.2rem;
+    padding: 14px 60px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-buka:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+/* Foto Galeri agar Seragam */
+.img-gallery {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.img-gallery:hover {
+    transform: scale(1.05);
+}
+
+
+/* ===== MOBILE: FOTO DI TENGAH, NAMA KIRI KANAN ===== */
+@media (max-width: 768px) {
+
+  .nama-mempelai {
+    font-size: 1.9rem;
+    margin-bottom: 6px;
+  }
+
+  .ortu-mempelai {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .foto-mempelai img {
+    max-width: 180px;
+    border-radius: 25px;
+  }
+}
+
